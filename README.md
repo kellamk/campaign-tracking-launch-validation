@@ -83,4 +83,4 @@ All fields are required. Times must include a timezone and fall inside the inclu
 
 `validate.py` orchestrates validation and reporting. `checks.sql` contains the relational checks. `campaign.json` defines approved mappings and coverage. `build_examples.py` creates deterministic fixtures. `test_validation.py` verifies gates and evidence preservation. `checks.json` describes check families for the evidence artifact; it does not execute checks.
 
-Prepared as an AI-assisted portfolio project. [Kellam Karst](https://www.linkedin.com/in/kellamkarst/) · [GitHub](https://github.com/kellamk)
+Independent portfolio project. [Kellam Karst](https://www.linkedin.com/in/kellamkarst/) · [GitHub](https://github.com/kellamk)
