@@ -1,0 +1,8 @@
+check,record,detail
+required_fields,4,Every field is required
+duplicate_event_id,affiliate_a_01_0,Event ID appears 2 times
+duplicate_stage,affiliate_a_01,Repeated stage: click
+campaign_mapping,3,Partner/campaign/product tuple is not approved
+campaign_mapping,4,Partner/campaign/product tuple is not approved
+attribution_continuity,affiliate_a_01,Attribution changes within journey
+event_order,affiliate_a_01,funded precedes its required predecessor

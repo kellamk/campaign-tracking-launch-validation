@@ -1,0 +1,3 @@
+check,record,detail
+duplicate_event_id,affiliate_a_01_0,Event ID appears 2 times
+duplicate_stage,affiliate_a_01,Repeated stage: click

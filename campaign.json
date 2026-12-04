@@ -1,0 +1,10 @@
+{
+  "campaign": "Synthetic spring acquisition launch",
+  "window_start": "2026-03-01T00:00:00Z",
+  "window_end": "2026-03-07T23:59:59Z",
+  "minimum_events_per_stage": 1,
+  "mappings": [
+    {"partner_id": "affiliate_a", "campaign_id": "spring_core", "product_id": "core"},
+    {"partner_id": "affiliate_b", "campaign_id": "spring_rewards", "product_id": "rewards"}
+  ]
+}

@@ -1,0 +1,4 @@
+check,record,detail
+required_fields,4,Every field is required
+campaign_mapping,4,Partner/campaign/product tuple is not approved
+attribution_continuity,affiliate_a_01,Attribution changes within journey

@@ -1,0 +1,9 @@
+[
+  "Exact schema and populated required fields",
+  "Timezone-aware timestamps inside the configured test window",
+  "Unique event IDs and one event per journey/stage",
+  "Approved partner/campaign/product mappings",
+  "Consistent attribution within a journey",
+  "Required predecessors and chronological event order",
+  "Minimum stage coverage for each approved mapping"
+]

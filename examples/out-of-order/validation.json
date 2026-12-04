@@ -1,0 +1,101 @@
+{
+  "status": "BLOCKED",
+  "synthetic": true,
+  "source": "out-of-order.csv",
+  "config": {
+    "campaign": "Synthetic spring acquisition launch",
+    "window_start": "2026-03-01T00:00:00Z",
+    "window_end": "2026-03-07T23:59:59Z",
+    "minimum_events_per_stage": 1,
+    "mappings": [
+      {
+        "partner_id": "affiliate_a",
+        "campaign_id": "spring_core",
+        "product_id": "core"
+      },
+      {
+        "partner_id": "affiliate_b",
+        "campaign_id": "spring_rewards",
+        "product_id": "rewards"
+      }
+    ]
+  },
+  "metadata": {
+    "rows": 20,
+    "journeys": 8,
+    "checks": [
+      "Exact schema and populated required fields",
+      "Timezone-aware timestamps inside the configured test window",
+      "Unique event IDs and one event per journey/stage",
+      "Approved partner/campaign/product mappings",
+      "Consistent attribution within a journey",
+      "Required predecessors and chronological event order",
+      "Minimum stage coverage for each approved mapping"
+    ]
+  },
+  "exceptions": [
+    {
+      "check": "event_order",
+      "record": "affiliate_a_01",
+      "detail": "approval precedes its required predecessor"
+    }
+  ],
+  "event_counts": [
+    {
+      "partner_id": "affiliate_a",
+      "campaign_id": "spring_core",
+      "product_id": "core",
+      "event_type": "application",
+      "events": 3
+    },
+    {
+      "partner_id": "affiliate_a",
+      "campaign_id": "spring_core",
+      "product_id": "core",
+      "event_type": "approval",
+      "events": 2
+    },
+    {
+      "partner_id": "affiliate_a",
+      "campaign_id": "spring_core",
+      "product_id": "core",
+      "event_type": "click",
+      "events": 4
+    },
+    {
+      "partner_id": "affiliate_a",
+      "campaign_id": "spring_core",
+      "product_id": "core",
+      "event_type": "funded",
+      "events": 1
+    },
+    {
+      "partner_id": "affiliate_b",
+      "campaign_id": "spring_rewards",
+      "product_id": "rewards",
+      "event_type": "application",
+      "events": 3
+    },
+    {
+      "partner_id": "affiliate_b",
+      "campaign_id": "spring_rewards",
+      "product_id": "rewards",
+      "event_type": "approval",
+      "events": 2
+    },
+    {
+      "partner_id": "affiliate_b",
+      "campaign_id": "spring_rewards",
+      "product_id": "rewards",
+      "event_type": "click",
+      "events": 4
+    },
+    {
+      "partner_id": "affiliate_b",
+      "campaign_id": "spring_rewards",
+      "product_id": "rewards",
+      "event_type": "funded",
+      "events": 1
+    }
+  ]
+}
